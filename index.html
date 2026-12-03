@@ -88,6 +88,9 @@
     [data-panel-word] { text-align: center; font: 300 clamp(76px, 14vw, 230px)/0.8 Figtree, sans-serif; letter-spacing: -0.05em; color: #fff; pointer-events: none; user-select: none; white-space: nowrap; }
     [data-panel-cover] { position: relative; display: flex; justify-content: center; align-items: flex-end; margin-top: clamp(-36px, -5.5vw, -95px); width: clamp(240px, 25vw, 370px); }
     .project-preview-card { width: 100%; aspect-ratio: 4/5; border-radius: 16px; overflow: hidden; box-shadow: 0 60px 100px -30px rgba(0,0,0,.55); display: flex; flex-direction: column; justify-content: space-between; padding: 24px; box-sizing: border-box; }
+    .project-preview-image { display: block; width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; border-radius: 16px; box-shadow: 0 60px 100px -30px rgba(0,0,0,.55); opacity: 0; transform: translateY(16px) scale(.98); }
+    .panel[data-in] .project-preview-image { animation: project-preview-reveal .85s cubic-bezier(.2,.8,.2,1) .12s both; }
+    @keyframes project-preview-reveal { to { opacity: 1; transform: none; } }
     .panel--yellow .project-preview-card { background: #FFFFFF; color: #111827; border: 1px solid rgba(0,0,0,.1); }
     .panel--dark .project-preview-card { background: linear-gradient(160deg, #16181d 0%, #0a0b0e 100%); color: #fff; border: 1px solid rgba(247,188,53,.35); }
     .mini-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
@@ -98,7 +101,34 @@
     .panel h3 { margin: 14px 0 0; max-width: 520px; font: 300 clamp(28px, 2.8vw, 44px)/1.06 Figtree, sans-serif; letter-spacing: -0.03em; text-wrap: balance; text-align: center; }
     .panel p.panel-desc { margin: 14px 0 0; max-width: 520px; font: 400 clamp(18px, 1.5vw, 22px)/1.55 Forum, serif; text-align: center; }
     .panel--dark p.panel-desc { color: rgba(255,255,255,.75); }
-    .panel-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; padding-top: 28px; margin-top: auto; }
+    .panel-actions { display: flex; flex-direction: column; align-items: stretch; width: min(100%, 240px); gap: 8px; padding-top: 28px; margin-top: auto; }
+    .panel-actions .pill-btn { display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 100%; min-height: 44px; padding: 0 16px !important; text-align: center; }
+
+    /* Certifications */
+    .certifications-section { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: center; gap: clamp(32px, 6vw, 88px); background: #000; color: #fff; padding: clamp(72px, 9vw, 120px) clamp(20px, 4vw, 56px); }
+    .certifications-section h2 { margin: 0; font: 300 clamp(36px, 4.4vw, 72px)/1 Figtree, sans-serif; letter-spacing: -0.035em; }
+    .certification-card { display: flex; align-items: center; gap: clamp(20px, 3vw, 36px); max-width: 720px; padding: clamp(24px, 4vw, 48px); border-radius: 24px; background: #F7BC35; color: #000; }
+    .certification-mark { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; width: clamp(64px, 8vw, 96px); aspect-ratio: 1; border-radius: 50%; background: #000; color: #F7BC35; font: 600 22px/1 Figtree, sans-serif; }
+    .certification-details { min-width: 0; }
+    .certification-issuer { margin: 0 0 10px; font: 400 16px/1.3 Forum, serif; color: rgba(0,0,0,.68); }
+    .certification-card h3 { margin: 0; font: 300 clamp(24px, 2.6vw, 38px)/1.08 Figtree, sans-serif; text-wrap: balance; }
+    .certification-year { display: inline-block; margin-top: 16px; font: 600 13px/1 Figtree, sans-serif; text-transform: uppercase; }
+    .certification-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; color: #000; font: 600 14px/1.2 Figtree, sans-serif; text-decoration: underline; text-underline-offset: 4px; }
+    .certification-link:hover { color: #000; }
+    #experience .focus-row[data-reveal] { transition-delay: .18s; }
+    .experience-project { margin-top: 20px; padding: clamp(20px, 2.4vw, 32px); border: 1px solid rgba(0,0,0,.14); border-left: 4px solid #F7BC35; border-radius: 12px; }
+    .experience-project[data-reveal] { transition-delay: .36s; }
+    .experience-project h3 { margin: 0; font: 300 clamp(22px, 2.2vw, 30px)/1.15 Figtree, sans-serif; text-wrap: pretty; }
+    .experience-project-meta { margin: 8px 0 0; font: 400 16px/1.4 Forum, serif; color: rgba(0,0,0,.62); }
+    .experience-project ul { display: grid; gap: 8px; margin: 18px 0 0; padding-left: 20px; font: 400 16px/1.45 Forum, serif; }
+    #experienceTitle { position: relative; width: fit-content; }
+    #experience { background: #000; color: #fff; }
+    #experienceTitle { color: #fff; }
+    #experience .focus-row { padding: clamp(22px, 3vw, 36px); border: 0; border-left: 4px solid #F7BC35; border-radius: 12px; background: #F7BC35; color: #000; }
+    #experience .focus-row > span:first-child, #experience .focus-row > span:last-child { color: #000 !important; }
+    #experience .focus-row:hover { padding-left: clamp(28px, calc(3vw + 6px), 42px); }
+    #experienceTitle::after { content: ""; position: absolute; left: 0; bottom: -12px; width: 100%; height: 3px; border-radius: 2px; background: #F7BC35; transform: scaleX(0); transform-origin: left center; transition: transform .7s cubic-bezier(.2,.8,.2,1) .25s; }
+    #experienceTitle[data-in]::after { transform: scaleX(1); }
 
     /* Banner */
     .banner-section { position: relative; background: #000; padding: clamp(12px, 1.5vw, 20px); }
@@ -117,12 +147,17 @@
     .stack-card.is-active { flex: 10 1 0%; background: #000 !important; color: #fff !important; }
     .stack-card-expanded { position: absolute; inset: 0; padding: clamp(24px, 3vw, 44px); display: none; flex-direction: column; justify-content: space-between; gap: 20px; }
     .stack-card.is-active .stack-card-expanded { display: flex; }
+    .stack-skills { display: flex; flex-wrap: wrap; align-content: center; gap: 10px; }
+    .stack-skill { border: 1px solid rgba(247,188,53,.42); border-radius: 999px; background: rgba(247,188,53,.12); color: #fff; padding: 9px 13px; font: 500 14px/1.2 Figtree, sans-serif; }
+    .stack-card:focus-visible { outline: 3px solid #000; outline-offset: 3px; z-index: 2; }
     .stack-card-collapsed { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: space-between; align-items: center; padding: 22px 0; }
     .stack-card.is-active .stack-card-collapsed { display: none; }
     .stack-vertical-label { writing-mode: vertical-rl; transform: rotate(180deg); font: 500 14px/1 Figtree, sans-serif; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; opacity: .85; }
     .stack-dots { display: flex; gap: 8px; }
-    .stack-dot { width: 8px; height: 8px; border-radius: 999px; border: 0; padding: 0; background: rgba(0,0,0,.3); cursor: pointer; transition: width .4s, background .4s; }
-    .stack-dot.is-active { width: 28px; background: #000; }
+    .stack-dot { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border: 0; padding: 0; background: transparent; cursor: pointer; }
+    .stack-dot::before { content: ""; width: 8px; height: 8px; border-radius: 999px; background: rgba(0,0,0,.3); transition: width .4s, background .4s; }
+    .stack-dot.is-active::before { width: 28px; background: #000; }
+    .stack-dot:focus-visible { outline: 2px solid #000; outline-offset: 1px; border-radius: 999px; }
 
     /* Education & Community Section */
     .focus-section { background: #fff; color: #000; padding: clamp(56px, 7vw, 100px) clamp(20px, 4vw, 56px); }
@@ -134,6 +169,8 @@
     .focus-highlight:hover { color: #000; }
     .focus-row { display: grid; grid-template-columns: auto 1fr auto; gap: 20px; align-items: baseline; padding: 18px 0; border-top: 1px solid rgba(0,0,0,.12); color: #000; transition: padding-left .3s; }
     .focus-row:hover { padding-left: 8px; color: #000; }
+    .experience-certificate-link { display: inline-flex; margin-top: 8px; color: #79550e; font: 600 14px/1.3 Figtree, sans-serif; text-decoration: underline; text-underline-offset: 3px; }
+    .experience-certificate-link:hover { color: #000; }
 
     /* FAQ */
     [data-faq] { background: #000; color: #fff; padding: clamp(24px, 3vw, 48px) clamp(20px, 4vw, 56px) clamp(64px, 8vw, 120px); }
@@ -187,6 +224,7 @@
       [data-hero-left] h1 { font-size: clamp(30px, 7vw, 42px); }
       [data-hero-right] p { font-size: clamp(18px, 4.5vw, 22px); }
       .focus-sticky { position: static; }
+      .certifications-section { grid-template-columns: 1fr; }
       [data-banner] { height: min(55vh, 460px); min-height: 320px; }
       footer { padding-top: 96px; }
       .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -194,6 +232,7 @@
     }
     @media (max-width: 640px) {
       [data-manifesto] { --sun2-width: min(200vw, 640px); }
+      .certification-card { align-items: flex-start; }
       [data-sun2-text] { min-height: calc(var(--sun2-width) / 1.6); padding-top: 96px; }
       [data-sun2-text] p { max-width: 100%; font-size: clamp(18px, min(5.2vw, 3.2vh), 22px); line-height: 1.2; letter-spacing: 0; }
       [data-carousel] { height: auto; flex-direction: column; }
@@ -206,7 +245,9 @@
       [data-signoff] { font-size: clamp(34px, 11vw, 72px); }
     }
     @media (prefers-reduced-motion: reduce) {
-      [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
+      [data-reveal] { opacity: 1 !important; translate: none !important; transform: none !important; transition: none !important; }
+      #experienceTitle::after { transform: scaleX(1); transition: none; }
+      .project-preview-image { opacity: 1; transform: none; animation: none !important; }
     }
   </style>
 </head>
@@ -220,12 +261,14 @@
 
     <div data-nav-links>
       <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
       <a href="#stack">Tech Stack</a>
+      <a href="#experience">Experience</a>
       <a href="#about">About</a>
       <a href="#faq">FAQ</a>
     </div>
 
-    <a href="mailto:akhilnayak023@gmail.com" data-nav-cta class="pill-btn">
+    <a href="#contact" data-nav-cta class="pill-btn">
       <span class="nav-sun-dot"></span>Hire Me
     </a>
 
@@ -240,10 +283,12 @@
     <button class="mobile-menu-close" id="menuClose" aria-label="Close menu">×</button>
     <div class="mobile-menu-links">
       <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
       <a href="#stack">Tech Stack</a>
+      <a href="#experience">Experience</a>
       <a href="#about">About</a>
       <a href="#faq">FAQ</a>
-      <a href="mailto:akhilnayak023@gmail.com">Contact</a>
+      <a href="#contact">Hire Me</a>
     </div>
   </div>
 
@@ -293,31 +338,20 @@
     </section>
 
     <!-- TWO PROJECT PANELS -->
-    <section class="panels-grid">
+    <section class="panels-grid" id="projectsGrid">
       <!-- Project 1: SkillForge -->
       <div class="panel panel--yellow" data-glow data-reveal>
         <div data-panel-word>forge<span style="color:#000">.</span></div>
         <div data-panel-cover>
-          <div class="project-preview-card">
-            <div style="font:600 12px/1 Figtree,sans-serif; letter-spacing:.12em; text-transform:uppercase; color:#4F46E5;">SkillForge · Career Readiness</div>
-            <div>
-              <div style="font:700 26px/1.1 Figtree,sans-serif; margin-bottom:10px; color:#111827;">Are you really job-ready?</div>
-              <div style="font:400 15px/1.45 Forum,serif; color:#4B5563;">Measuring real skills through timed assessments, targeted practice, and human mentor project reviews.</div>
-              <div class="mini-pills">
-                <span class="mini-pill">React.js</span>
-                <span class="mini-pill">FastAPI / Node</span>
-                <span class="mini-pill">Assessments</span>
-              </div>
-            </div>
-            <div style="font:600 12px/1 Figtree,sans-serif; color:#4F46E5;">Bridging College &amp; Industry →</div>
-          </div>
+          <img class="project-preview-image" src="assets/project-previews/skillforge.svg" alt="SkillForge career readiness dashboard with an 82 percent readiness score and skill progress indicators" width="720" height="900" loading="eager" />
         </div>
         <div class="panel-tag">Full-Stack Platform · Skill Verification</div>
         <h3>SkillForge: Bridging College Learning &amp; Industry</h3>
         <p class="panel-desc">A career readiness and skill verification platform that helps students prove real-world job readiness through timed assessments, targeted practice, and mentor project reviews.</p>
         <div class="panel-actions">
-          <a href="https://github.com/AkhilBanoth" target="_blank" rel="noopener" class="pill-btn" style="background:#000; color:#fff; font:600 14px/1 Figtree,sans-serif; padding:15px 24px; border-radius:999px;">View on GitHub</a>
-          <a href="https://www.linkedin.com/in/akhil-banoth-1a3504324/" target="_blank" rel="noopener" class="pill-btn" style="border:1.5px solid #000; color:#000; font:600 14px/1 Figtree,sans-serif; padding:13.5px 24px; border-radius:999px;">Project Post</a>
+          <a href="https://forge-frontend-ten.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open SkillForge live demo" class="pill-btn" style="background:#F7BC35; color:#000; font:600 14px/1 Figtree,sans-serif; padding:15px 24px; border-radius:999px;">Live Demo</a>
+          <a href="https://github.com/AkhilBanoth" target="_blank" rel="noopener" aria-label="Open Akhil Banoth's GitHub profile from SkillForge" class="pill-btn" style="background:#000; color:#fff; font:600 14px/1 Figtree,sans-serif; padding:15px 24px; border-radius:999px;">View on GitHub</a>
+          <a href="https://www.linkedin.com/in/akhil-banoth-1a3504324/" target="_blank" rel="noopener" aria-label="Open Akhil Banoth's LinkedIn profile from SkillForge" class="pill-btn" style="border:1.5px solid #000; color:#000; font:600 14px/1 Figtree,sans-serif; padding:13.5px 24px; border-radius:999px;">LinkedIn Profile</a>
         </div>
       </div>
 
@@ -325,28 +359,51 @@
       <div class="panel panel--dark" data-reveal>
         <div data-panel-word>dhoni<span style="color:#F7BC35">.</span></div>
         <div data-panel-cover>
-          <div class="project-preview-card">
-            <div style="font:600 12px/1 Figtree,sans-serif; letter-spacing:.12em; text-transform:uppercase; color:#F7BC35;">7 · Dhoni AI Assistant</div>
-            <div>
-              <div style="font:600 24px/1.15 Figtree,sans-serif; margin-bottom:10px; color:#fff;">Ask anything about MS Dhoni</div>
-              <div style="font:400 15px/1.45 Forum,serif; color:rgba(255,255,255,.72);">Career milestones, ICC trophies, CSK &amp; IPL chapters, captaincy insights, and iconic finishes.</div>
-              <div class="mini-pills">
-                <span class="mini-pill">AI / LLM</span>
-                <span class="mini-pill">Python</span>
-                <span class="mini-pill">React.js</span>
-              </div>
-            </div>
-            <div style="font:600 12px/1 Figtree,sans-serif; color:#F7BC35;">Interactive Cricket AI →</div>
-          </div>
+          <img class="project-preview-image" src="assets/project-previews/dhoni-ai.svg" alt="Dhoni AI chat interface with a cricket question and featured topic prompts" width="720" height="900" loading="eager" />
         </div>
         <div class="panel-tag" style="color:rgba(255,255,255,.7);">AI Web App · Conversational Assistant</div>
         <h3>Dhoni AI: Interactive Cricket Legacy Assistant</h3>
         <p class="panel-desc">An AI-powered Q&amp;A interface dedicated to MS Dhoni’s legacy—delivering structured prompts and instant insights on World Cup finals, IPL chapters, and captaincy milestones.</p>
         <div class="panel-actions">
-          <a href="https://github.com/AkhilBanoth" target="_blank" rel="noopener" class="pill-btn" style="background:#F7BC35; color:#000; font:600 14px/1 Figtree,sans-serif; padding:15px 24px; border-radius:999px;">View on GitHub</a>
-          <a href="https://www.linkedin.com/in/akhil-banoth-1a3504324/" target="_blank" rel="noopener" class="pill-btn" style="border:1.5px solid rgba(255,255,255,.5); color:#fff; font:600 14px/1 Figtree,sans-serif; padding:13.5px 24px; border-radius:999px;">Project Post</a>
+          <a href="https://dhoni-ai-two.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Dhoni AI live demo" class="pill-btn" style="background:#F7BC35; color:#000; font:600 14px/1 Figtree,sans-serif; padding:15px 24px; border-radius:999px;">Live Demo</a>
+          <a href="https://github.com/AkhilBanoth" target="_blank" rel="noopener" aria-label="Open Akhil Banoth's GitHub profile from Dhoni AI" class="pill-btn" style="background:#F7BC35; color:#000; font:600 14px/1 Figtree,sans-serif; padding:15px 24px; border-radius:999px;">View on GitHub</a>
+          <a href="https://www.linkedin.com/in/akhil-banoth-1a3504324/" target="_blank" rel="noopener" aria-label="Open Akhil Banoth's LinkedIn profile from Dhoni AI" class="pill-btn" style="border:1.5px solid rgba(255,255,255,.5); color:#fff; font:600 14px/1 Figtree,sans-serif; padding:13.5px 24px; border-radius:999px;">LinkedIn Profile</a>
         </div>
       </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="focus-section" id="experience" aria-labelledby="experienceTitle">
+      <div class="focus-grid">
+        <div class="focus-sticky">
+          <h2 id="experienceTitle" data-reveal>Experience<span style="color:#F7BC35">.</span></h2>
+        </div>
+        <div style="display:flex; flex-direction:column; min-width:0;">
+          <div class="focus-row" data-reveal>
+            <span style="font:400 17px/1 Forum,serif; color:#B8811A; min-width:52px;">EXP</span>
+            <span>
+              <span style="display:block; font:300 clamp(20px,1.9vw,28px)/1.15 Figtree,sans-serif; letter-spacing:-0.02em;">MERN Stack Developer Intern</span>
+              <span style="display:block; margin-top:6px; font:400 17px/1.45 Forum,serif; color:rgba(0,0,0,.6);">Edunet Foundation (NxtGen 3.0) · 12/2024 – 01/2025</span>
+              <a class="experience-certificate-link" href="https://www.linkedin.com/in/akhil-banoth-1a3504324/overlay/Certifications/1024222555/treasury/?profileId=ACoAAFHx2AsB0DTMHmkL-ss1nsS-llqEzru-gDE" target="_blank" rel="noopener noreferrer" aria-label="View MERN Stack Developer Intern certificate on LinkedIn">View internship certificate <span aria-hidden="true"> ↗</span></a>
+            </span>
+            <span style="font:400 15px/1 Forum,serif; color:rgba(0,0,0,.5); white-space:nowrap;">Experience</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="certifications-section" id="certifications" aria-labelledby="certificationsTitle">
+      <h2 id="certificationsTitle">Certifications<span style="color:#F7BC35">.</span></h2>
+      <article class="certification-card" data-reveal aria-labelledby="googleAiCertification">
+        <div class="certification-mark" aria-hidden="true">AI</div>
+        <div class="certification-details">
+          <p class="certification-issuer">Coursera</p>
+          <h3 id="googleAiCertification">Google AI Professional Certification</h3>
+          <span class="certification-year">2026</span>
+          <a class="certification-link" href="https://www.coursera.org/account/accomplishments/specialization/ARVM7I88XHPX" target="_blank" rel="noopener noreferrer" aria-label="View Google AI Professional Certification on Coursera">View certificate <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
     </section>
 
     <!-- ABOUT BANNER -->
@@ -366,10 +423,10 @@
     <!-- INTERACTIVE TECH STACK ACCORDION -->
     <section class="stack-section" id="stack" data-glow>
       <div class="stack-head" data-reveal>
-        <h2>Core tech stack<span style="color:#fff">.</span></h2>
+        <h2>Tech Stack<span style="color:#fff">.</span></h2>
         <div style="display:flex; align-items:center; gap:14px; font:400 18px/1.3 Forum,serif;">
-          <span style="font:300 40px/1 Figtree,sans-serif; letter-spacing:-0.04em;">6+</span>
-          <span>Core technologies<br><span style="color:rgba(0,0,0,.6);">Python · MERN · FastAPI · SQL/NoSQL · AI</span></span>
+          <span style="font:300 40px/1 Figtree,sans-serif; letter-spacing:-0.04em;">43</span>
+          <span>Technologies<br><span style="color:rgba(0,0,0,.6);">Languages · Web · Data · AI · Cloud</span></span>
         </div>
       </div>
 
@@ -550,7 +607,9 @@
         <p class="footer-label">Explore</p>
         <a href="#">Home</a>
         <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
         <a href="#stack">Tech Stack</a>
+        <a href="#experience">Experience</a>
         <a href="#about">About</a>
         <a href="#faq">FAQ</a>
       </div>
@@ -576,6 +635,8 @@
     </div>
   </footer>
 
+  <script src="projects-data.js"></script>
+  <script src="tech-stack-data.js"></script>
   <script>
     // Mobile Menu
     const menuToggle = document.getElementById('menuToggle');
@@ -598,20 +659,84 @@
     menuClose.addEventListener('click', closeMenu);
     mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
 
+    // Render project entries stored outside the page markup.
+    const projectsGrid = document.getElementById('projectsGrid');
+    window.projectsData.forEach(project => {
+      const panel = document.createElement('article');
+      panel.className = 'panel panel--dark';
+      panel.setAttribute('data-reveal', '');
+
+      const wordmark = document.createElement('div');
+      wordmark.setAttribute('data-panel-word', '');
+      wordmark.textContent = 'dineflow.';
+      panel.appendChild(wordmark);
+
+      const cover = document.createElement('div');
+      cover.setAttribute('data-panel-cover', '');
+      const preview = document.createElement('img');
+      preview.className = 'project-preview-image';
+      preview.src = 'assets/project-previews/dineflow.svg';
+      preview.alt = 'DineFlow restaurant operations dashboard showing orders, kitchen tickets, and table service';
+      preview.width = 720;
+      preview.height = 900;
+      preview.loading = 'eager';
+      cover.appendChild(preview);
+      panel.appendChild(cover);
+
+      const category = document.createElement('div');
+      category.className = 'panel-tag';
+      category.style.color = 'rgba(255,255,255,.7)';
+      category.textContent = 'Full-Stack Platform · Restaurant Operations';
+      const title = document.createElement('h3');
+      title.textContent = project.title;
+      const description = document.createElement('p');
+      description.className = 'panel-desc';
+      description.textContent = project.description;
+      panel.append(category, title, description);
+
+      const actions = document.createElement('div');
+      actions.className = 'panel-actions';
+      [
+        { label: 'Live Demo', url: project.liveDemo, primary: true },
+        { label: 'GitHub', url: project.github, primary: false },
+        { label: 'LinkedIn Profile', url: project.linkedin, primary: false }
+      ].forEach(link => {
+        const anchor = document.createElement('a');
+        anchor.href = link.url || '#';
+        anchor.className = 'pill-btn';
+        anchor.textContent = link.label;
+        anchor.setAttribute('aria-label', `${link.label} for ${project.title}`);
+        if (link.url === '#') {
+          anchor.setAttribute('aria-disabled', 'true');
+          anchor.title = `${link.label} link not available yet`;
+          anchor.addEventListener('click', event => event.preventDefault());
+        } else {
+          anchor.target = '_blank';
+          anchor.rel = 'noopener noreferrer';
+        }
+        anchor.style.cssText = link.primary
+          ? 'background:#F7BC35; color:#000; font:600 14px/1 Figtree,sans-serif; padding:15px 24px; border-radius:999px;'
+          : 'border:1.5px solid rgba(255,255,255,.5); color:#fff; font:600 14px/1 Figtree,sans-serif; padding:13.5px 24px; border-radius:999px;';
+        actions.appendChild(anchor);
+      });
+      panel.appendChild(actions);
+      projectsGrid.appendChild(panel);
+    });
+
     // Interactive Tech Stack Accordion
-    const stackItems = [
-      { label: 'React.js', title: 'MERN Frontend & React.js', text: 'Building responsive, interactive user interfaces and single-page web applications with React.js, modern JavaScript (ES6+), HTML5, and CSS3.' },
-      { label: 'Python + FastAPI', title: 'FastAPI & Python Backends', text: 'Engineering high-performance RESTful APIs, validation pipelines, and clean backend services with Python and FastAPI.' },
-      { label: 'MERN Stack', title: 'Node.js & Express Architecture', text: 'Full-stack JavaScript development across MongoDB, Express.js, React.js, and Node.js—connecting intuitive UIs with reliable server logic.' },
-      { label: 'Databases', title: 'MongoDB & PostgreSQL', text: 'Designing flexible NoSQL document schemas in MongoDB alongside structured relational databases and queries in PostgreSQL.' },
-      { label: 'Applied AI', title: 'AI Integrations & Assistants', text: 'Building practical AI-powered applications like Dhoni AI—combining prompt design, LLM APIs, and responsive full-stack interfaces.' }
-    ];
+    const stackItems = window.techStackGroups;
 
     let activeIndex = 0;
     const carouselEl = document.getElementById('stackCarousel');
     const dotsEl = document.getElementById('stackDots');
 
     function renderStack() {
+      const focusedCardIndex = carouselEl.contains(document.activeElement)
+        ? document.activeElement.dataset.stackIndex
+        : null;
+      const focusedDotIndex = dotsEl.contains(document.activeElement)
+        ? document.activeElement.dataset.stackIndex
+        : null;
       carouselEl.innerHTML = '';
       dotsEl.innerHTML = '';
 
@@ -619,15 +744,20 @@
         const isOn = i === activeIndex;
         const card = document.createElement('div');
         card.className = 'stack-card' + (isOn ? ' is-active' : '');
+        card.dataset.stackIndex = i;
+        card.setAttribute('role', 'button');
+        card.setAttribute('tabindex', '0');
+        card.setAttribute('aria-expanded', String(isOn));
+        card.setAttribute('aria-label', `${item.label} technologies`);
+        card.setAttribute('aria-controls', `stack-content-${i}`);
         card.style.background = isOn ? '#000' : (i % 2 ? '#fff' : 'rgba(0,0,0,.08)');
         card.style.color = isOn ? '#fff' : '#000';
         card.innerHTML = `
-          <div class="stack-card-expanded">
+          <div class="stack-card-expanded" id="stack-content-${i}">
             <div style="display:flex; justify-content:space-between; align-items:center; gap:16px;">
-              <div style="font:400 18px/1.3 Forum,serif; color:#F7BC35;">★ &nbsp;${item.title}</div>
-              <div style="font:400 16px/1 Forum,serif; color:rgba(255,255,255,.5); white-space:nowrap;">${item.label}</div>
+              <div style="font:400 18px/1.3 Forum,serif; color:#F7BC35;">★ &nbsp;${item.label}</div>
             </div>
-            <p style="margin:0; font:400 clamp(20px,2.1vw,30px)/1.35 Forum,serif; max-width:820px;">${item.text}</p>
+            <div class="stack-skills">${item.technologies.map(technology => `<span class="stack-skill">${technology}</span>`).join('')}</div>
             <div style="font:600 15px/1 Figtree,sans-serif; color:#F7BC35;">Akhil Banoth · Full-Stack &amp; AI</div>
           </div>
           <div class="stack-card-collapsed">
@@ -636,15 +766,30 @@
             <div style="width:8px; height:8px; border-radius:50%; background:currentColor; opacity:.35;"></div>
           </div>
         `;
-        card.addEventListener('click', () => { activeIndex = i; renderStack(); resetAuto(); });
+        const activateCard = () => { activeIndex = i; renderStack(); resetAuto(); };
+        card.addEventListener('click', activateCard);
+        card.addEventListener('keydown', event => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            activateCard();
+          }
+        });
         carouselEl.appendChild(card);
 
         const dot = document.createElement('button');
         dot.className = 'stack-dot' + (isOn ? ' is-active' : '');
+        dot.dataset.stackIndex = i;
         dot.setAttribute('aria-label', 'Show ' + item.label);
+        dot.setAttribute('aria-pressed', String(isOn));
         dot.addEventListener('click', () => { activeIndex = i; renderStack(); resetAuto(); });
         dotsEl.appendChild(dot);
       });
+
+      if (focusedCardIndex !== null) {
+        carouselEl.querySelector(`[data-stack-index="${focusedCardIndex}"]`)?.focus({ preventScroll: true });
+      } else if (focusedDotIndex !== null) {
+        dotsEl.querySelector(`[data-stack-index="${focusedDotIndex}"]`)?.focus({ preventScroll: true });
+      }
     }
 
     let autoTimer;

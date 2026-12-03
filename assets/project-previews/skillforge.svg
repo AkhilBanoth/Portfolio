@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900">
+  <rect width="720" height="900" fill="#f1f3f8"/>
+  <rect x="28" y="28" width="664" height="844" rx="24" fill="#fff" stroke="#dfe3ec"/>
+  <circle cx="68" cy="66" r="18" fill="#5145cd"/>
+  <path d="M61 67h14m-7-7v14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <text x="98" y="72" fill="#17182a" font-family="Figtree,Arial,sans-serif" font-size="23" font-weight="700">SkillForge</text>
+  <text x="565" y="70" fill="#676a79" font-family="Figtree,Arial,sans-serif" font-size="14">My profile</text>
+  <path d="M28 105h664" stroke="#e8eaf0"/>
+  <rect x="58" y="132" width="604" height="50" rx="12" fill="#f3f1ff"/>
+  <text x="78" y="163" fill="#5145cd" font-family="Figtree,Arial,sans-serif" font-size="14" font-weight="600">CAREER READINESS</text>
+  <text x="58" y="234" fill="#17182a" font-family="Figtree,Arial,sans-serif" font-size="32" font-weight="700">Your next opportunity,</text>
+  <text x="58" y="274" fill="#17182a" font-family="Figtree,Arial,sans-serif" font-size="32" font-weight="700">built on real skills.</text>
+  <text x="58" y="309" fill="#6f7280" font-family="Figtree,Arial,sans-serif" font-size="16">Track your progress and prepare with purpose.</text>
+  <rect x="58" y="344" width="604" height="202" rx="18" fill="#17182a"/>
+  <text x="88" y="387" fill="#c9c5ff" font-family="Figtree,Arial,sans-serif" font-size="14" font-weight="600">OVERALL READINESS</text>
+  <text x="88" y="456" fill="#fff" font-family="Figtree,Arial,sans-serif" font-size="58" font-weight="700">82%</text>
+  <text x="89" y="489" fill="#b9bbc8" font-family="Figtree,Arial,sans-serif" font-size="14">You’re building strong momentum</text>
+  <circle cx="567" cy="444" r="65" fill="none" stroke="#39394d" stroke-width="12"/>
+  <circle cx="567" cy="444" r="65" fill="none" stroke="#f7bc35" stroke-width="12" stroke-linecap="round" stroke-dasharray="335 408" transform="rotate(-90 567 444)"/>
+  <text x="537" y="451" fill="#fff" font-family="Figtree,Arial,sans-serif" font-size="20" font-weight="700">82%</text>
+  <text x="58" y="594" fill="#17182a" font-family="Figtree,Arial,sans-serif" font-size="20" font-weight="700">Skill snapshot</text>
+  <text x="58" y="622" fill="#777986" font-family="Figtree,Arial,sans-serif" font-size="14">Strengths and opportunities to grow</text>
+  <rect x="58" y="650" width="604" height="82" rx="14" fill="#fafaff" stroke="#e7e5f4"/>
+  <circle cx="91" cy="691" r="16" fill="#e9e6ff"/>
+  <path d="m84 691 5 5 9-11" fill="none" stroke="#5145cd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="122" y="687" fill="#272838" font-family="Figtree,Arial,sans-serif" font-size="15" font-weight="600">Frontend development</text>
+  <text x="122" y="710" fill="#777986" font-family="Figtree,Arial,sans-serif" font-size="13">Strong foundation · 88%</text>
+  <rect x="542" y="684" width="92" height="8" rx="4" fill="#e7e5f4"/>
+  <rect x="542" y="684" width="81" height="8" rx="4" fill="#5145cd"/>
+  <rect x="58" y="748" width="604" height="82" rx="14" fill="#fafaff" stroke="#e7e5f4"/>
+  <circle cx="91" cy="789" r="16" fill="#fff2d6"/>
+  <path d="M91 779v12l8 5" fill="none" stroke="#c48710" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="122" y="785" fill="#272838" font-family="Figtree,Arial,sans-serif" font-size="15" font-weight="600">Timed assessments</text>
+  <text x="122" y="808" fill="#777986" font-family="Figtree,Arial,sans-serif" font-size="13">Next milestone · 3 challenges</text>
+  <rect x="542" y="782" width="92" height="8" rx="4" fill="#e7e5f4"/>
+  <rect x="542" y="782" width="59" height="8" rx="4" fill="#f7bc35"/>
+</svg>

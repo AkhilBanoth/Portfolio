@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900">
+  <rect width="720" height="900" fill="#0a0d11"/>
+  <rect x="26" y="26" width="668" height="848" rx="24" fill="#11171e" stroke="#252d36"/>
+  <circle cx="68" cy="67" r="20" fill="#f7bc35"/>
+  <path d="M58 62h20v13H58zm3-5h14v5H61zm1 21h12" fill="none" stroke="#14171a" stroke-width="2" stroke-linejoin="round"/>
+  <text x="102" y="63" fill="#fff" font-family="Figtree,Arial,sans-serif" font-size="20" font-weight="700">DineFlow</text>
+  <text x="102" y="84" fill="#929ca7" font-family="Figtree,Arial,sans-serif" font-size="12">RESTAURANT OPERATIONS</text>
+  <rect x="568" y="48" width="96" height="36" rx="18" fill="#1b2926"/>
+  <circle cx="587" cy="66" r="5" fill="#60d7a3"/>
+  <text x="601" y="71" fill="#a7e8ca" font-family="Figtree,Arial,sans-serif" font-size="11" font-weight="600">ON SHIFT</text>
+  <path d="M26 109h668" stroke="#252d36"/>
+  <text x="58" y="155" fill="#fff" font-family="Figtree,Arial,sans-serif" font-size="23" font-weight="700">Executive cockpit</text>
+  <text x="58" y="180" fill="#909aa6" font-family="Figtree,Arial,sans-serif" font-size="13">Today’s service at a glance</text>
+  <rect x="58" y="202" width="188" height="104" rx="14" fill="#1a2028" stroke="#29323d"/>
+  <text x="76" y="231" fill="#9da7b2" font-family="Figtree,Arial,sans-serif" font-size="11" font-weight="600">TODAY’S REVENUE</text>
+  <text x="76" y="273" fill="#fff" font-family="Figtree,Arial,sans-serif" font-size="26" font-weight="700">₹48,650</text>
+  <text x="76" y="291" fill="#61d7a3" font-family="Figtree,Arial,sans-serif" font-size="10">+12% this week</text>
+  <rect x="266" y="202" width="188" height="104" rx="14" fill="#1a2028" stroke="#29323d"/>
+  <text x="284" y="231" fill="#9da7b2" font-family="Figtree,Arial,sans-serif" font-size="11" font-weight="600">ACTIVE ORDERS</text>
+  <text x="284" y="273" fill="#fff" font-family="Figtree,Arial,sans-serif" font-size="26" font-weight="700">08</text>
+  <text x="284" y="291" fill="#f7bc35" font-family="Figtree,Arial,sans-serif" font-size="10">5 in kitchen</text>
+  <rect x="474" y="202" width="188" height="104" rx="14" fill="#1a2028" stroke="#29323d"/>
+  <text x="492" y="231" fill="#9da7b2" font-family="Figtree,Arial,sans-serif" font-size="11" font-weight="600">TABLES IN USE</text>
+  <text x="492" y="273" fill="#fff" font-family="Figtree,Arial,sans-serif" font-size="26" font-weight="700">12 / 18</text>
+  <text x="492" y="291" fill="#9da7b2" font-family="Figtree,Arial,sans-serif" font-size="10">Dining room</text>
+  <text x="58" y="355" fill="#fff" font-family="Figtree,Arial,sans-serif" font-size="18" font-weight="700">Kitchen dispatch</text>
+  <text x="590" y="355" fill="#f7bc35" font-family="Figtree,Arial,sans-serif" font-size="12" font-weight="600">VIEW QUEUE →</text>
+  <rect x="58" y="378" width="604" height="104" rx="14" fill="#1a2028" stroke="#29323d"/>
+  <rect x="76" y="397" width="64" height="28" rx="14" fill="#382d18"/>
+  <text x="91" y="416" fill="#f7bc35" font-family="Figtree,Arial,sans-serif" font-size="11" font-weight="700">#1048</text>
+  <text x="157" y="416" fill="#fff" font-family="Figtree,Arial,sans-serif" font-size="14" font-weight="600">Table 06 · 2 items</text>
+  <text x="76" y="451" fill="#9da7b2" font-family="Figtree,Arial,sans-serif" font-size="12">Paneer tikka · Masala chai</text>
+  <rect x="501" y="402" width="140" height="32" rx="16" fill="#24372f"/>
+  <circle cx="518" cy="418" r="4" fill="#61d7a3"/>
+  <text x="530" y="422" fill="#a7e8ca" font-family="Figtree,Arial,sans-serif" font-size="11" font-weight="600">PREPARING</text>
+  <text x="537" y="456" fill="#909aa6" font-family="Figtree,Arial,sans-serif" font-size="11">12 min elapsed</text>
+  <rect x="58" y="496" width="604" height="104" rx="14" fill="#1a2028" stroke="#29323d"/>
+  <rect x="76" y="515" width="64" height="28" rx="14" fill="#382d18"/>
+  <text x="91" y="534" fill="#f7bc35" font-family="Figtree,Arial,sans-serif" font-size="11" font-weight="700">#1049</text>
+  <text x="157" y="534" fill="#fff" font-family="Figtree,Arial,sans-serif" font-size="14" font-weight="600">Table 11 · 3 items</text>
+  <text x="76" y="569" fill="#9da7b2" font-family="Figtree,Arial,sans-serif" font-size="12">Veg thali · Dal makhani · Naan</text>
+  <rect x="501" y="520" width="140" height="32" rx="16" fill="#3b2b1d"/>
+  <circle cx="518" cy="536" r="4" fill="#f1a665"/>
+  <text x="530" y="540" fill="#f3c49d" font-family="Figtree,Arial,sans-serif" font-size="11" font-weight="600">QUEUED</text>
+  <text x="537" y="574" fill="#909aa6" font-family="Figtree,Arial,sans-serif" font-size="11">2 min elapsed</text>
+  <text x="58" y="657" fill="#fff" font-family="Figtree,Arial,sans-serif" font-size="18" font-weight="700">Floor overview</text>
+  <text x="58" y="681" fill="#909aa6" font-family="Figtree,Arial,sans-serif" font-size="12">12 occupied · 6 available</text>
+  <g fill="#17352c" stroke="#3f9f78" stroke-width="1.5">
+    <rect x="58" y="710" width="90" height="55" rx="11"/><rect x="161" y="710" width="90" height="55" rx="11"/><rect x="264" y="710" width="90" height="55" rx="11"/>
+    <rect x="367" y="710" width="90" height="55" rx="11"/><rect x="470" y="710" width="90" height="55" rx="11"/>
+  </g>
+  <g fill="#a7e8ca" font-family="Figtree,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+    <text x="103" y="743">T01 · SEATED</text><text x="206" y="743">T02 · SEATED</text><text x="309" y="743">T03 · SEATED</text><text x="412" y="743">T04 · SEATED</text><text x="515" y="743">T05 · SEATED</text>
+  </g>
+  <rect x="58" y="785" width="604" height="50" rx="12" fill="#252017"/>
+  <path d="M80 809h13m-6-6 6 6-6 6" fill="none" stroke="#f7bc35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="111" y="814" fill="#f7d98e" font-family="Figtree,Arial,sans-serif" font-size="12">Reservations, billing, and staff tools</text>
+</svg>
